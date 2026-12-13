@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Venol Raymond is a U.S. Army veteran and public affairs professional focused on international affairs, public policy, and public service.">
+  <title>Venol Raymond — Public Affairs &amp; Public Policy</title>
+  <style>
+    :root {
+      --navy: #0c2340;
+      --navy-deep: #08182c;
+      --navy-mid: #173556;
+      --ivory: #f7f3ea;
+      --ivory-deep: #efe6d6;
+      --paper: #fffdf8;
+      --gold: #6f5224;
+      --gold-line: #b89a62;
+      --gold-soft: #e7d7b4;
+      --ink: #1b2a3d;
+      --muted: #53493c;
+      --line: #e3d7c3;
+      --shadow: 0 18px 40px rgba(12, 35, 64, 0.08);
+      --radius: 18px;
+      --nav-h: 76px;
+      --max: 1100px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--ivory);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -48px;
+      background: var(--paper);
+      color: var(--navy);
+      padding: 8px 12px;
+      border-radius: 8px;
+      z-index: 200;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 24, 44, 0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(184, 154, 98, 0.35);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      min-height: var(--nav-h);
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--ivory);
+      text-decoration: none;
+      font-family: Georgia, "Iowan Old Style", Palatino, serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+    }
+
+    .brand span {
+      color: var(--gold-soft);
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(231, 215, 180, 0.45);
+      border-radius: 10px;
+      background: transparent;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-toggle-icon,
+    .nav-toggle-icon::before,
+    .nav-toggle-icon::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--ivory);
+      position: relative;
+    }
+
+    .nav-toggle-icon::before,
+    .nav-toggle-icon::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+
+    .nav-toggle-icon::before { top: -6px; }
+    .nav-toggle-icon::after { top: 6px; }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: #f3ead8;
+      text-decoration: none;
+      font-size: 0.86rem;
+      padding: 7px 10px;
+      border-radius: 999px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible,
+    .nav-links a.active {
+      color: var(--navy-deep);
+      background: var(--gold-soft);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: var(--ivory);
+      background:
+        radial-gradient(circle at 82% 18%, rgba(184, 154, 98, 0.28), transparent 28%),
+        linear-gradient(155deg, var(--navy-deep), var(--navy) 58%, #143152);
+      padding: 84px 24px 96px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 1px solid rgba(231, 215, 180, 0.28);
+      pointer-events: none;
+    }
+
+    .hero-inner,
+    .section-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .hero-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.45fr 0.7fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold-line);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .section .eyebrow,
+    .timeline .role,
+    .tag-label {
+      color: var(--gold);
+    }
+
+    h1 {
+      font-size: clamp(3.1rem, 6.4vw, 5.4rem);
+      color: var(--paper);
+    }
+
+    .headline {
+      max-width: 38rem;
+      margin: 18px 0 0;
+      color: var(--gold-soft);
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+
+    .lead {
+      max-width: 40rem;
+      margin: 16px 0 0;
+      font-size: 1.12rem;
+      color: #f4efe4;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+
+    .button:focus-visible,
+    .nav-links a:focus-visible,
+    .nav-toggle:focus-visible,
+    .brand:focus-visible {
+      outline: 3px solid var(--gold-soft);
+      outline-offset: 3px;
+    }
+
+    .button-primary {
+      background: var(--gold-soft);
+      color: var(--navy-deep);
+    }
+
+    .button-primary:hover {
+      background: var(--paper);
+    }
+
+    .button-secondary {
+      border-color: rgba(231, 215, 180, 0.55);
+      color: var(--ivory);
+    }
+
+    .button-secondary:hover {
+      background: rgba(247, 243, 234, 0.08);
+    }
+
+    .monogram-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .monogram {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 35% 30%, #fffdf8, var(--ivory) 46%, #e7d7b4);
+      color: var(--navy);
+      box-shadow:
+        0 0 0 10px rgba(184, 154, 98, 0.22),
+        0 0 0 11px rgba(231, 215, 180, 0.7);
+      font-family: Georgia, "Iowan Old Style", Palatino, serif;
+      font-size: 4.4rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    section {
+      scroll-margin-top: calc(var(--nav-h) + 16px);
+    }
+
+    .section {
+      padding: 92px 24px;
+    }
+
+    .section-paper {
+      background: var(--paper);
+    }
+
+    .section-navy {
+      background:
+        radial-gradient(circle at 10% 0%, rgba(184, 154, 98, 0.18), transparent 26%),
+        var(--navy);
+      color: var(--ivory);
+    }
+
+    .section-head {
+      max-width: 42rem;
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: clamp(2.1rem, 4vw, 2.9rem);
+      color: var(--navy);
+    }
+
+    .section-navy h2,
+    .section-navy .section-head p {
+      color: var(--ivory);
+    }
+
+    .section-head p,
+    .about-copy {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .about-copy {
+      max-width: 46rem;
+      font-size: 1.12rem;
+    }
+
+    .education-list,
+    .interest-list {
+      display: grid;
+      gap: 14px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .education-list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold-line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+    }
+
+    .card p,
+    .timeline p {
+      margin: 10px 0 0;
+      color: var(--muted);
+    }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0 0 0 28px;
+      list-style: none;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--gold-line);
+    }
+
+    .timeline > li {
+      position: relative;
+      padding: 8px 0 22px 18px;
+    }
+
+    .timeline > li::before {
+      content: "";
+      position: absolute;
+      left: -28px;
+      top: 16px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--ivory);
+      border: 3px solid var(--gold);
+    }
+
+    .timeline h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+    }
+
+    .role {
+      margin: 6px 0 0;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .timeline ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    .project-grid,
+    .language-grid,
+    .interest-list {
+      display: grid;
+      gap: 18px;
+    }
+
+    .project-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      background: var(--paper);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tags li,
+    .skill-list li {
+      padding: 7px 11px;
+      border-radius: 999px;
+      background: var(--ivory-deep);
+      color: var(--navy);
+      font-size: 0.88rem;
+    }
+
+    .tag-label {
+      margin: 18px 0 0;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skill-list li {
+      background: rgba(247, 243, 234, 0.1);
+      color: var(--ivory);
+      border: 1px solid rgba(231, 215, 180, 0.4);
+      padding: 10px 14px;
+      font-size: 0.98rem;
+    }
+
+    .language-grid {
+      grid-template-columns: repeat(5, 1fr);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .language-card {
+      background: var(--navy);
+      color: var(--ivory);
+      border-radius: var(--radius);
+      min-height: 148px;
+      padding: 22px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(184, 154, 98, 0.45);
+      box-shadow: var(--shadow);
+    }
+
+    .language-card h3 {
+      color: var(--paper);
+      font-size: 1.35rem;
+    }
+
+    .language-note {
+      align-self: flex-start;
+      margin-top: 16px;
+      color: var(--navy-deep);
+      background: var(--gold-soft);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .interest-list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .interest-list li {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold-line);
+      border-radius: 14px;
+      padding: 18px 18px 18px 16px;
+      color: var(--navy);
+      font-family: Georgia, "Iowan Old Style", Palatino, serif;
+      font-size: 1.12rem;
+    }
+
+    .contact-card {
+      max-width: 640px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .contact-card p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    .contact-card .button {
+      margin-top: 22px;
+      background: var(--navy);
+      color: var(--ivory);
+    }
+
+    .contact-card .button:hover {
+      background: var(--navy-mid);
+    }
+
+    .site-footer {
+      background: var(--navy-deep);
+      color: #eadfcb;
+      padding: 28px 24px 36px;
+    }
+
+    .site-footer p {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .site-footer p + p {
+      margin-top: 8px;
+      color: #d9cbb3;
+      font-size: 0.92rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.24s; }
+
+    @media (max-width: 980px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px;
+        background: var(--navy-deep);
+        border-bottom: 1px solid rgba(184, 154, 98, 0.35);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 12px 14px;
+      }
+
+      .site-header {
+        position: sticky;
+      }
+
+      .nav {
+        position: relative;
+      }
+
+      .hero-inner,
+      .education-list,
+      .project-grid,
+      .language-grid,
+      .interest-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 56px;
+      }
+
+      .hero::before {
+        inset: 12px;
+      }
+
+      .monogram {
+        width: 156px;
+        height: 156px;
+        font-size: 3.2rem;
+      }
+
+      .monogram-wrap {
+        order: -1;
+      }
+
+      .language-card {
+        min-height: 0;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .language-note {
+        margin-top: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Deliverable 4: accessible theme switch and mobile refinements */
+    .theme-toggle { flex-shrink: 0; min-height: 44px; padding: 8px 12px; border: 1px solid #b89a62; border-radius: 10px; background: transparent; color: #f7f3ea; font: inherit; font-size: .82rem; cursor: pointer; }
+    .theme-toggle:focus-visible, .site-footer a:focus-visible { outline: 3px solid #e7d7b4; outline-offset: 3px; }
+    .nav-links a { display: block; transition: background-color .2s, color .2s; }
+    .site-footer a { color: #e7d7b4; text-underline-offset: 3px; }
+    .contact-card .button { max-width: 100%; overflow-wrap: anywhere; display: inline-block; padding: 12px 18px; }
+    .timeline ul li { padding: 0; margin: 5px 0; }
+    html[data-theme="dark"] { color-scheme: dark; --ivory: #f4efe4; --paper: #fffdf8; --ink: #f4efe4; --muted: #d0c8ba; --gold: #e7c98b; --line: #43526a; --shadow: 0 12px 30px rgba(0,0,0,.25); }
+    html[data-theme="dark"] body, html[data-theme="dark"] .section:not(.section-navy) { background: #101d2e; }
+    html[data-theme="dark"] .section.section-paper { background: #142338; }
+    html[data-theme="dark"] .card, html[data-theme="dark"] .interest-list li { background: #1b2d43; color: #f4efe4; }
+    html[data-theme="dark"] h2, html[data-theme="dark"] .card h3, html[data-theme="dark"] .timeline h3 { color: #f4efe4; }
+    html[data-theme="dark"] .contact-card .button { background: #e7d7b4; color: #08182c; }
+    @media (max-width: 1150px) {
+      .nav { gap: 8px; }
+      .nav-toggle { display: inline-flex; margin-left: auto; flex-shrink: 0; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; padding: 12px; background: var(--navy-deep); max-height: 70vh; overflow-y: auto; }
+      .nav-links.open { display: flex; }
+      .nav { position: relative; }
+    }
+    @media (max-width: 480px) {
+      .nav { padding: 10px 12px; }
+      .brand { font-size: 1rem; }
+      .theme-toggle { padding: 6px 8px; }
+      .hero, .section { padding-left: 18px; padding-right: 18px; }
+      h1 { font-size: clamp(2.4rem, 10vw, 3.1rem); overflow-wrap: anywhere; }
+      .hero-inner, .card, .language-card { min-width: 0; }
+      .section { padding-top: 56px; padding-bottom: 56px; }
+      .timeline h3 { overflow-wrap: anywhere; }
+      .contact-card .button { font-size: .9rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .nav-links a { transition: none; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top">Venol <span>Raymond</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span class="nav-toggle-icon"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#initiatives">Initiatives</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="reveal">
+          <p class="eyebrow">Public service · International engagement</p>
+          <h1>Venol Raymond</h1>
+          <p class="headline">U.S. Army Veteran | Public Affairs Professional | International Affairs &amp; Public Policy</p>
+          <p class="lead">Dedicated to public service, international engagement, leadership, and building meaningful connections across cultures.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">View experience</a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/venol-raymond-6891aa64">LinkedIn</a>
+          </div>
+        </div>
+        <div class="monogram-wrap reveal reveal-delay-2">
+          <div class="monogram" role="img" aria-label="VR monogram for Venol Raymond">VR</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">About me</p>
+          <h2>A path shaped by service</h2>
+        </div>
+        <p class="about-copy reveal">I am a former U.S. Army Staff Sergeant with a background in public affairs, international studies, and public policy. Originally from Haiti, I have developed a multicultural perspective through military service, higher education, and professional experience in public service. My professional journey includes experience with the U.S. Department of State, community organizations, and veteran support programs. I am passionate about international engagement, cross-cultural communication, leadership, and lifelong learning.</p>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="education">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Education</p>
+          <h2>Academic background</h2>
+        </div>
+        <ul class="education-list">
+          <li class="card reveal">
+            <h3>Master of Science</h3>
+            <p>Public Policy and Administration.</p>
+          </li>
+          <li class="card reveal reveal-delay-1">
+            <h3>Bachelor of Science</h3>
+            <p>International Studies.</p>
+          </li>
+          <li class="card reveal reveal-delay-2">
+            <h3>Further study</h3>
+            <p>Additional academic studies at The George Washington University.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Professional experience</p>
+          <h2>Service across institutions</h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal">
+            <h3>U.S. Department of State</h3>
+            <p class="role">Public Affairs Experience</p>
+            <ul>
+              <li>Public affairs and international engagement.</li>
+              <li>Cross-cultural communication and public service.</li>
+              <li>Experience in diplomatic environments.</li>
+            </ul>
+          </li>
+          <li class="reveal">
+            <h3>United States Army</h3>
+            <p class="role">Former Staff Sergeant</p>
+            <ul>
+              <li>Military service across multiple international locations.</li>
+              <li>Leadership, teamwork, and adaptability.</li>
+              <li>Commitment to service and organizational excellence.</li>
+            </ul>
+          </li>
+          <li class="reveal">
+            <h3>Harris County Community Services Department</h3>
+            <p class="role">Veteran Eligibility Specialist</p>
+            <ul>
+              <li>Veteran support and eligibility services.</li>
+              <li>Community engagement and public assistance.</li>
+            </ul>
+          </li>
+          <li class="reveal">
+            <h3>Alliance for Multicultural Community Services</h3>
+            <p class="role">Sentinels of Freedom Fellowship</p>
+            <ul>
+              <li>Community service and multicultural engagement.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="initiatives">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Projects and professional initiatives</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="project-grid">
+          <article class="card project-card reveal">
+            <h3>International Public Affairs</h3>
+            <p>Experience in public affairs through an internship at the U.S. Embassy in Ghana and an internship with the Office of Arabian Peninsula Affairs.</p>
+            <p class="tag-label">Skills</p>
+            <ul class="tags">
+              <li>Public Affairs</li>
+              <li>International Relations</li>
+              <li>Diplomacy</li>
+            </ul>
+          </article>
+          <article class="card project-card reveal reveal-delay-1">
+            <h3>Veteran and Community Support</h3>
+            <p>Professional experience supporting veteran eligibility services and participating in community-focused fellowship opportunities.</p>
+            <p class="tag-label">Skills</p>
+            <ul class="tags">
+              <li>Community Engagement</li>
+              <li>Public Service</li>
+              <li>Veteran Advocacy</li>
+            </ul>
+          </article>
+          <article class="card project-card reveal reveal-delay-2">
+            <h3>Generative AI Personal Portfolio</h3>
+            <p>An academic project exploring AI-assisted website development, prompt engineering, responsive web design, version control, and website deployment.</p>
+            <p class="tag-label">Tools</p>
+            <ul class="tags">
+              <li>Generative AI</li>
+              <li>Cursor/Grok Build</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Git</li>
+              <li>GitHub Pages</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="skills">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Capabilities</h2>
+        </div>
+        <ul class="skill-list reveal">
+          <li>Leadership</li>
+          <li>Public Affairs</li>
+          <li>International Relations</li>
+          <li>Public Policy</li>
+          <li>Cross-Cultural Communication</li>
+          <li>Community Engagement</li>
+          <li>Teamwork</li>
+          <li>Adaptability</li>
+          <li>Multilingual Communication</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="languages">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Languages</p>
+          <h2>Languages</h2>
+        </div>
+        <ul class="language-grid">
+          <li class="language-card reveal"><h3>English</h3></li>
+          <li class="language-card reveal"><h3>Haitian Creole</h3></li>
+          <li class="language-card reveal"><h3>French</h3></li>
+          <li class="language-card reveal"><h3>Spanish</h3></li>
+          <li class="language-card reveal reveal-delay-1">
+            <h3>Chinese</h3>
+            <span class="language-note">Learning</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="interests">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Professional interests</p>
+          <h2>Areas of focus</h2>
+        </div>
+        <ul class="interest-list">
+          <li class="reveal">International Affairs and Diplomacy</li>
+          <li class="reveal">Public Policy and Administration</li>
+          <li class="reveal">Community Development</li>
+          <li class="reveal">Veteran Support</li>
+          <li class="reveal">Generative Artificial Intelligence</li>
+          <li class="reveal">Cross-Cultural Engagement</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Connect</h2>
+        </div>
+        <article class="card contact-card reveal">
+          <h3>LinkedIn</h3>
+          <p>Professional inquiries can be sent through Venol Raymond’s LinkedIn profile.</p>
+          <a class="button" href="https://www.linkedin.com/in/venol-raymond-6891aa64">linkedin.com/in/venol-raymond-6891aa64</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Venol Raymond · Personal portfolio · <a href="https://www.linkedin.com/in/venol-raymond-6891aa64">LinkedIn</a></p>
+    <p>This is a personal website and is not an official U.S. government site.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.querySelector(".nav-toggle");
+      var links = document.querySelector("#nav-links");
+      var navAnchors = links.querySelectorAll("a");
+
+      function closeMenu() {
+        links.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+      }
+
+      toggle.addEventListener("click", function () {
+        var open = links.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+
+      navAnchors.forEach(function (anchor) {
+        anchor.addEventListener("click", closeMenu);
+      });
+
+
+      var themeButton = document.getElementById("theme-toggle");
+      function setTheme(dark) {
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        themeButton.setAttribute("aria-pressed", String(dark));
+        themeButton.textContent = dark ? "Light mode" : "Dark mode";
+      }
+      var savedTheme;
+      try { savedTheme = localStorage.getItem("portfolio-theme"); } catch (e) {}
+      setTheme(savedTheme === "dark");
+      themeButton.addEventListener("click", function () {
+        var dark = document.documentElement.dataset.theme !== "dark";
+        setTheme(dark);
+        try { localStorage.setItem("portfolio-theme", dark ? "dark" : "light"); } catch (e) {}
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && links.classList.contains("open")) { closeMenu(); toggle.focus(); }
+      });
+
+      var sections = document.querySelectorAll("main section[id]");
+      var linkMap = {};
+      navAnchors.forEach(function (anchor) {
+        linkMap[anchor.getAttribute("href").slice(1)] = anchor;
+      });
+
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            navAnchors.forEach(function (anchor) {
+              anchor.classList.remove("active");
+              anchor.removeAttribute("aria-current");
+            });
+            var current = linkMap[entry.target.id];
+            if (current) { current.classList.add("active"); current.setAttribute("aria-current", "location"); }
+          });
+        }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
+
+        sections.forEach(function (section) {
+          if (linkMap[section.id]) observer.observe(section);
+        });
+
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          });
+        }, { threshold: 0.18, rootMargin: "0px 0px -8% 0px" });
+
+        document.querySelectorAll(".reveal").forEach(function (item) {
+          revealObserver.observe(item);
+        });
+      } else {
+        document.querySelectorAll(".reveal").forEach(function (item) {
+          item.classList.add("is-visible");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
